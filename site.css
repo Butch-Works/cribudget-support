@@ -100,3 +100,15 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
 /* Inline links remain distinguishable by weight as well as color. */
 .prose p a:not(.button),.guide-steps p a{font-weight:700;text-decoration:none;border-radius:3px}
 @media(hover:hover){.prose p a:not(.button):hover,.guide-steps p a:hover{background:var(--soft);color:#0b3c32}}
+
+/* Illustrated quick start: horizontal cards on desktop, stacked actions on phones. */
+.quick-start ol{list-style:none;padding:0;gap:10px;margin-top:16px}
+.quick-start li{min-width:0}
+.quick-start li a{display:flex;align-items:center;gap:11px;min-height:75px;height:100%;padding:11px 12px;background:var(--paper);border:1px solid var(--edge);border-radius:13px;line-height:1.22;text-decoration:none}
+.step-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:11px;background:#e0efe7;color:#155a48}
+.step-icon svg{display:block}
+.step-copy{display:grid;gap:4px}
+.step-kicker{font-size:.7rem;line-height:1;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:750}
+.quick-start li a:after{content:"";margin-inline-start:auto;margin-inline-end:3px;flex:0 0 6px;width:6px;height:6px;border-block-start:1.5px solid currentColor;border-inline-end:1.5px solid currentColor;transform:rotate(45deg)}
+@media(hover:hover){.quick-start li a:hover{background:#f6faf6;border-color:#a5c5b3}}
+@media(max-width:720px){.quick-start ol{grid-template-columns:1fr}.quick-start li a{min-height:58px;padding-block:8px}}
