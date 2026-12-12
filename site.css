@@ -55,3 +55,24 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
 
 /* Match the iPhone app's two-color wordmark without splitting its accessible name. */
 .wordmark{white-space:nowrap}.wordmark-cri{color:#15578c}.wordmark-budget{color:#247347}
+
+/* Touch layouts. Keep desktop screenshots and full guide labels unchanged. */
+.topic-short{display:none}
+@media (max-width:600px){
+  .top .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:0;min-height:0;padding-block:5px 0}
+  .top .brand{justify-self:start;min-height:44px}
+  .top nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--edge)}
+  .top nav a{display:grid;align-items:center;justify-items:center;min-height:44px;text-align:center}
+  .top nav a.current{text-decoration-thickness:.15em}
+  .hero .art{padding:clamp(14px,4.5vw,24px);border-radius:22px}
+  .hero .frames{display:block}
+  .hero .frames img:first-child{width:min(100%,290px);margin-inline:auto}
+  .hero .frames img:nth-child(2){display:none}
+  .hero .art figcaption{text-align:center;margin-block-start:14px}
+  .guide-nav ol{display:block;padding-left:1.5rem}
+  .guide-nav li{margin:0}
+  .guide-nav li+li{border-top:1px solid var(--edge)}
+  .guide-nav li a{display:flex;align-items:center;min-height:44px;width:100%;padding:6px 2px}
+  .topic-full{display:none}
+  .topic-short{display:inline}
+}
