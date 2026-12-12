@@ -52,3 +52,6 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
 .shot-scroll img{display:block;width:auto;max-width:100%;max-height:66vh;max-height:66dvh;height:auto;margin:auto;border-radius:12px}
 .shot-viewer.zoomed .shot-scroll img{width:660px;max-width:none;max-height:none;margin:0}
 @media(max-width:560px){.quick-start ol{grid-template-columns:1fr;gap:0}.guide-shot{width:min(100%,275px);max-width:none}.guide-feature .back-contents{margin-top:7px}}
+
+/* Match the iPhone app's two-color wordmark without splitting its accessible name. */
+.wordmark{white-space:nowrap}.wordmark-cri{color:#15578c}.wordmark-budget{color:#247347}
