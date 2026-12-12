@@ -76,3 +76,27 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
   .topic-full{display:none}
   .topic-short{display:inline}
 }
+
+/* Distinguish links with shape, weight, and focus rather than permanent underlines. */
+.top nav,.foot nav{gap:6px}
+.top nav a,.foot nav a,.guide-nav a,.quick-start a,.back-contents a,.feature-guide,.guide-foot a{text-decoration:none}
+.top nav a,.foot nav a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 11px;border-radius:9px;color:var(--muted);line-height:1.2}
+.top nav a[aria-current=page]{background:var(--soft);color:var(--green);font-weight:750}
+.guide-nav a{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 7px;border-radius:8px;font-weight:650;line-height:1.35}
+.guide-nav a::after{content:"";flex:0 0 6px;width:6px;height:6px;border-block-start:1.5px solid currentColor;border-inline-end:1.5px solid currentColor;transform:rotate(45deg);margin-inline:0 3px;opacity:.7}
+.feature-guide,.guide-foot a,.back-contents a{font-weight:700;border-radius:8px}
+.feature-guide,.guide-foot a{display:inline-flex;align-items:center;min-height:44px}
+@media (hover:hover){
+  .top nav a:hover,.foot nav a:hover,.guide-nav a:hover{background:var(--soft);color:var(--green)}
+  .feature-guide:hover,.guide-foot a:hover,.quick-start a:hover,.back-contents a:hover{color:#0b3c32;background:var(--soft)}
+}
+.top nav a:focus-visible,.foot nav a:focus-visible,.guide-nav a:focus-visible{outline-offset:2px}
+@media (max-width:600px){
+  .top nav{gap:4px;padding-block:3px 5px}
+  .top nav a{min-height:44px;padding-inline:4px}
+  .guide-nav li a{min-height:44px;padding-inline:8px}
+}
+
+/* Inline links remain distinguishable by weight as well as color. */
+.prose p a:not(.button),.guide-steps p a{font-weight:700;text-decoration:none;border-radius:3px}
+@media(hover:hover){.prose p a:not(.button):hover,.guide-steps p a:hover{background:var(--soft);color:#0b3c32}}
