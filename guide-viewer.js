@@ -18,7 +18,7 @@
       event.preventDefault();
       source = link;
       image.alt = link.querySelector('img')?.alt || link.dataset.alt || link.textContent.trim();
-      image.src = link.href;
+      image.src = link.dataset.imageSrc;
       setZoom(false);
       document.documentElement.classList.add('shot-open');
       dialog.showModal();

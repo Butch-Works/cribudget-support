@@ -31,7 +31,6 @@ h1,h2,h3{line-height:1.12;letter-spacing:-.035em;margin:0 0 18px}h1{font-size:cl
 .quick-start ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 2rem;margin:12px 0 0;padding-left:1.25rem;font-weight:700}
 .quick-start a,.back-contents a{display:inline-flex;align-items:center;min-height:44px}
 .guide-nav{scroll-margin-top:18px}
-.guide-shot a:after{content:"↗";position:absolute;right:6px;bottom:6px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;color:#fff;background:var(--green)}
 .guide-shot a{position:relative}
 .guide-shot img{aspect-ratio:9/19.5;object-fit:contain;object-position:top;background:white}
 .guide-shot figcaption{font-size:.9rem}
@@ -49,8 +48,6 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
 .shot-toolbar button{font:inherit;font-size:.87rem;font-weight:700;color:var(--green);background:var(--soft);border:1px solid var(--edge);border-radius:8px;min-height:44px;padding:4px 10px;cursor:pointer}
 .shot-toolbar button:focus-visible,.shot-scroll:focus-visible{outline:3px solid #347b64;outline-offset:-3px}
 .shot-scroll{overflow:auto;max-height:72vh;max-height:72dvh;overscroll-behavior:contain;background:var(--soft);padding:12px;touch-action:auto}
-.shot-scroll img{display:block;width:auto;max-width:100%;max-height:66vh;max-height:66dvh;height:auto;margin:auto;border-radius:12px}
-.shot-viewer.zoomed .shot-scroll img{width:660px;max-width:none;max-height:none;margin:0}
 @media(max-width:560px){.quick-start ol{grid-template-columns:1fr;gap:0}.guide-shot{width:min(100%,275px);max-width:none}.guide-feature .back-contents{margin-top:7px}}
 
 /* Match the iPhone app's two-color wordmark without splitting its accessible name. */
@@ -212,3 +209,17 @@ body:has(.screenshot-dialog[open]){overflow:hidden}
 .preview-device{width:min(100%,460px);margin-inline:auto;isolation:isolate}
 .screenshot-toolbar{z-index:2}
 .screenshot-toolbar button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* Guide images use the same two-layer iPhone frame as the homepage. */
+.guide-device{display:block}
+.guide-shot .guide-device img{border:0;border-radius:0;aspect-ratio:auto}
+.guide-shot .guide-enlarge{display:flex;align-items:center;justify-content:flex-end;min-height:44px;font-weight:650;font-size:.86rem}
+.guide-shot figcaption{margin-top:0}
+.shot-scroll .guide-device{width:min(100%,32vh);width:min(100%,32dvh);margin-inline:auto}
+.shot-viewer.zoomed .shot-scroll .guide-device{width:660px;margin-inline:0}
+.guide-preview-page{padding-block:24px 40px}
+.guide-preview{display:none}
+.guide-preview:target{display:block}
+.guide-preview-page:has(.guide-preview:target) .guide-preview-empty{display:none}
+.guide-preview h1{font-size:clamp(1.5rem,4vw,2.25rem);margin-block:14px 22px;max-width:none}
+.guide-preview .guide-device{width:min(100%,460px);margin-inline:auto}
