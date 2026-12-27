@@ -141,8 +141,8 @@ html.shot-open{overflow:hidden;scrollbar-gutter:stable}
 
 /* Portfolio iPhone mockup. The source screenshot and its controls stay intact. */
 .iphone-shot{
-  --device-radius:clamp(1.45rem,3.5vw,2.15rem);
-  --screen-radius:calc(var(--device-radius) - .48rem);
+  --device-radius:16.5% / 7.6%;
+  --screen-radius:15.4% / 7.1%;
   --rim-light:#939c98;
   --rim-dark:#3d4641;
   position:relative;
